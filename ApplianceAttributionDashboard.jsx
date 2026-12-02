@@ -847,8 +847,8 @@ export default function ApplianceAttributionDashboard() {
             </div>
           </div>
           <div className="asd-ctx" style={{ paddingBottom: 2 }}>
-            <div style={{ fontSize: 15, fontWeight: 650 }}>{consumer.name}</div>
-            <div style={{ fontSize: 12, color: COLORS.muted, ...NUM }}>Service no. {scno} · {dayLabel} · {versionLabel(view)}</div>
+            <div style={{ fontSize: 13, fontWeight: 650 }}>{consumer.name}</div>
+            <div style={{ fontSize: 10, color: COLORS.muted, ...NUM }}>Service no. {scno} · {dayLabel} · {versionLabel(view)}</div>
           </div>
         </div>
 
