@@ -806,7 +806,7 @@ export default function ApplianceAttributionDashboard() {
         <header style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: 20, flexWrap: "wrap", paddingBottom: 18, borderBottom: `1px solid ${COLORS.border}`, marginBottom: 20 }}>
           <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
             <img src="./logo-full.png" alt="Andhra Pradesh logo" style={{ width: 128, height: 72, objectFit: "contain", flexShrink: 0 }} />
-            <img src="./apepdcl_logo.jpeg" alt="APEPDCL logo" style={{ width: 128, height: 72, objectFit: "contain", flexShrink: 0 }} />
+            <img src="./apepdcl_logo.jpeg" alt="APEPDCL logo" style={{ width: 132, height: 80, objectFit: "contain", flexShrink: 0 }} />
             <div>
               <h1 style={{ margin: 0, fontSize: 26, fontWeight: 700, letterSpacing: "-0.02em" }}>Appliance Attribution Dashboard</h1>
               <p style={{ margin: "6px 0 0", fontSize: 14, color: COLORS.muted, maxWidth: 720, lineHeight: 1.55 }}>
