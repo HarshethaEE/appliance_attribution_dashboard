@@ -28,9 +28,9 @@ const DEFAULT_DAY = "2026-07-02";
 // Readings live in one file per consumer, in three folders, each with an index.json ({ scno: [dates] }):
 //   public/data/v1/   Versions 1 and 2      public/data/v1b/  Version 1.b      public/data/v3/  Version 3
 // c.v1Dates / c.v1bDates / c.v3Dates come from those indexes, so the dates are listed before a consumer's file is fetched.
-const V1_DIR = "/data/v1/";
-const V1B_DIR = "/data/v1b/";
-const V3_DIR = "/data/v3/";
+const V1_DIR = "./data/v1/";
+const V1B_DIR = "./data/v1b/";
+const V3_DIR = "./data/v3/";
 // Fetch a JSON file. A dev server answers a missing file with the app's index.html (status 200), which would
 // otherwise surface as "Unexpected token '<'", so say plainly that the file is not where the app looks for it.
 function fetchJson(url) {
@@ -805,7 +805,7 @@ export default function ApplianceAttributionDashboard() {
         {/* ------------------------------------------------ header */}
         <header style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", gap: 20, flexWrap: "wrap", paddingBottom: 18, borderBottom: `1px solid ${COLORS.border}`, marginBottom: 20 }}>
           <div style={{ display: "flex", alignItems: "flex-start", gap: 16 }}>
-            <img src="dist/logo-full.png" alt="" aria-hidden="true" style={{ width: 128, height: 72, objectFit: "contain", flexShrink: 0 }} />
+            <img src="./logo-full.png" alt="" aria-hidden="true" style={{ width: 128, height: 72, objectFit: "contain", flexShrink: 0 }} />
             <div>
               
               <h1 style={{ margin: 0, fontSize:
